@@ -1,3 +1,7 @@
 # Image sources
 
 - `Frieren/Frieren.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/frieren.jpg), credited to @MEINOSS in the source repository. Personal collection only; redistribution rights have not been verified.
+
+- `Frieren/Fern.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/frieren_fern.jpg), credited to @QUASARCAKE.
+- `Chainsaw-Man/Reze.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/chainsaw_reze.jpg), credited to @dsuV4sW8qYWHQVL.
+- `Chainsaw-Man/Denji.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/chainsaw_denji.jpg), credited to Leo.
