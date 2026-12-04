@@ -9,3 +9,7 @@
 - `Demon-Slayer/Tanjiro.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/demonslayer_tanjiro.jpg), credited to Not listed.
 - `Evangelion/Evangelion.jpeg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/evangelion.jpeg), credited to atomicxx.
 - `Jujutsu-Kaisen/Gojo.png` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/jujutsu_gojo.png), credited to Pouletroti555.
+
+- `One-Piece/Luffy.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/one_piece_luffy.jpg), artist: Not verified.
+- `Violet-Evergarden/Violet.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/violetevergarden.jpg), artist: @SuikkaGcy.
+- `Tokyo-Ghoul/Kaneki.jpeg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/kaneki.jpeg), artist: Not verified.
