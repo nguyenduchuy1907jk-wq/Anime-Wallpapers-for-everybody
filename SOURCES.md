@@ -21,3 +21,6 @@
 
 - `Wallpapers/Sandrone.webp` — [source](https://github.com/Touhouywn/dsh-theme-sandrone/blob/HEAD/dsh-theme-sandrone/assets/background.webp), Sandrone theme artwork; original artist not verified.
 - `Wallpapers/Sandrone_02.webp` — [source](https://github.com/Touhouywn/dsh-theme-sandrone/blob/HEAD/dsh-theme-sandrone/assets/opening-art.webp), Sandrone theme artwork; original artist not verified.
+
+- `Wallpapers/Odette.jpg` — [source](https://github.com/lkdx0220/Genshin-odette-skin-dsh/blob/HEAD/assets/bg-dark.jpg), 1920 × 1080, original artist not verified.
+- `Wallpapers/Odette_02.jpg` — [source](https://github.com/lkdx0220/Genshin-odette-skin-dsh/blob/HEAD/assets/hero-light.jpg), 1920 × 1080, original artist not verified.
