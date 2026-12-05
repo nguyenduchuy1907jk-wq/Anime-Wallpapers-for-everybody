@@ -16,3 +16,5 @@
 
 - `Wallpapers/Makima.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/chainsawman_makima.jpg), credited to YIONES.
 - `Wallpapers/Yoru.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/chainsawman_yoru.jpg), credited to am88121.
+
+- `Wallpapers/Eula.png` — [source](https://github.com/maybetalvez/wallpapers/blob/main/justeula.png), 3840 × 2160; original artist not verified.
