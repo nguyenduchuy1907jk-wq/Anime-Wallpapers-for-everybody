@@ -30,3 +30,5 @@
 - `Wallpapers/Itsuki.jpg` — [source](https://github.com/VulKan-42069/Nakano-Room/blob/HEAD/public/Asset/Itsuki/Itsuki3.jpg), portrait wallpaper; original artist not verified.
 - `Wallpapers/Ayaka.webp` — [source](https://github.com/GniX-114514/dsh-Genshin-Impact-Kamisato-Ayaka-ui/blob/HEAD/assets/spring.webp), landscape theme artwork; original artist not verified.
 - `Wallpapers/Skirk.webp` — [source](https://github.com/cjjchina3088191870-sudo/dsh-plugin-miku-theme/blob/HEAD/assets/skirk/source/hero-v3.webp), transparent character artwork, not a complete desktop wallpaper; original artist not verified.
+
+- `Wallpapers/Mai.png` — [source](https://github.com/doki-theme/doki-theme-assets/blob/HEAD/backgrounds/wallpapers/mai_dark.png), minimalist Doki Theme artwork.
