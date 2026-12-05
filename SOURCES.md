@@ -24,3 +24,9 @@
 
 - `Wallpapers/Odette.jpg` — [source](https://github.com/lkdx0220/Genshin-odette-skin-dsh/blob/HEAD/assets/bg-dark.jpg), 1920 × 1080, original artist not verified.
 - `Wallpapers/Odette_02.jpg` — [source](https://github.com/lkdx0220/Genshin-odette-skin-dsh/blob/HEAD/assets/hero-light.jpg), 1920 × 1080, original artist not verified.
+
+- `Wallpapers/Asa_Yoru.jpg` — [source](https://github.com/Arunachalam-gojosaturo/luna-hyprdots/blob/HEAD/.config/wallpapers/defaults/images_sfw/wp12464613-asa-manga-desktop-wallpapers.jpg), manga collage, landscape; original artist not verified.
+- `Wallpapers/Citlali.webp` — [source](https://github.com/syhneversigh/dsh-citlali-veil-theme/blob/HEAD/assets/citlali-night.webp), portrait wallpaper; original artist not verified.
+- `Wallpapers/Itsuki.jpg` — [source](https://github.com/VulKan-42069/Nakano-Room/blob/HEAD/public/Asset/Itsuki/Itsuki3.jpg), portrait wallpaper; original artist not verified.
+- `Wallpapers/Ayaka.webp` — [source](https://github.com/GniX-114514/dsh-Genshin-Impact-Kamisato-Ayaka-ui/blob/HEAD/assets/spring.webp), landscape theme artwork; original artist not verified.
+- `Wallpapers/Skirk.webp` — [source](https://github.com/cjjchina3088191870-sudo/dsh-plugin-miku-theme/blob/HEAD/assets/skirk/source/hero-v3.webp), transparent character artwork, not a complete desktop wallpaper; original artist not verified.
