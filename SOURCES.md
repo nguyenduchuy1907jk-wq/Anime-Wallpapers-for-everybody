@@ -13,3 +13,6 @@
 - `Wallpapers/Luffy.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/one_piece_luffy.jpg), artist: Not verified.
 - `Wallpapers/Violet.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/violetevergarden.jpg), artist: @SuikkaGcy.
 - `Wallpapers/Kaneki.jpeg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/kaneki.jpeg), artist: Not verified.
+
+- `Wallpapers/Makima.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/chainsawman_makima.jpg), credited to YIONES.
+- `Wallpapers/Yoru.jpg` — [source](https://github.com/Joao2Pereira1/Wallpapers/blob/HEAD/Animes/chainsawman_yoru.jpg), credited to am88121.
